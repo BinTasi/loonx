@@ -1,6 +1,6 @@
 #!name=高德地图去广告
 #!desc=移除开屏广告、首页推荐、打车广告、地点推荐及广告，精简我的页面。
-#!icon=https://github.com/luestr/IconResource/blob/173d41fe13f74590ab9449ee1ae1feb7be2f2b5b/App_icon/1024px/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE.png
+#!icon=https://raw.githubusercontent.com/luestr/IconResource/refs/heads/main/App_icon/120px/Amap.png
 #!author=可莉
 
 [Rewrite]
